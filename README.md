@@ -17,16 +17,9 @@ I'm *Mohammad Towheed Lone, an aspiring **Data Scientist & Data Analyst* passion
 ---
 
 ### 🛠️ Technologies & Tools
-![Python](https://shields.io)
-![C](https://shields.io)
-![MySQL](https://shields.io)
-![Pandas](https://shields.io)
-![NumPy](https://shields.io)
-![Matplotlib](https://shields.io)
-![Seaborn](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
-
+$a = "https://skillicons"
+$b = ".dev/icons?i=python,c,mysql,git,github,vscode"
+"<img src="$a$b" />" | Set-Clipboard
 * *Languages:* Python, SQL, C
 * *Data & Visualization:* Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 * *Version Control:* Git, GitHub
