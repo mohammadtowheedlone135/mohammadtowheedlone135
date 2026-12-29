@@ -1,16 +1,23 @@
-## Hi there 👋
+# 👋 Hi, I'm Mohammad Towheed Lone
 
-<!--
-**mohammadtowheedlone135/mohammadtowheedlone135** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 Aspiring Data Scientist • Data Analyst • Lifelong Learner
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+
+I'm *Mohammad Towheed Lone, an aspiring **Data Scientist & Data Analyst* passionate about turning raw datasets into clear visual stories and actionable insights.
+
+* 🐍 Currently strengthening my *Python* and *SQL* skills
+* 📊 Building exploratory data analysis (EDA) & visualization projects with *Pandas, NumPy, Matplotlib & Seaborn*
+* 🧠 Learning through real-world datasets (such as my *Video Game Sales Analysis* project)
+* 💡 Interested in statistical modeling, machine learning, and data-driven problem solving
+* 📚 Always exploring new tools and datasets
+
+---
+
+### 🛠️ Technologies & Tools
+
+* *Languages:* Python, SQL, C
+* *Data & Visualization:* Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
+* *Version Control:* Git, GitHub
