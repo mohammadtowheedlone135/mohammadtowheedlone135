@@ -17,6 +17,7 @@ I'm *Mohammad Towheed Lone, an aspiring **Data Scientist & Data Analyst* passion
 ---
 
 ### 🛠️ Technologies & Tools
+<img src="https://skillicons.dev/icons?i=python,c,mysql,git,github,vscode" />
 
 * *Languages:* Python, SQL, C
 * *Data & Visualization:* Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
